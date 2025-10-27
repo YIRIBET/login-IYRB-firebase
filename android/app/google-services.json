@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "898537984923",
+    "project_id": "test-login-a930e",
+    "storage_bucket": "test-login-a930e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898537984923:android:f4f485df6092b993a4073e",
+        "android_client_info": {
+          "package_name": "com.example.login_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDryGyCe2fDVfLrpzPUaCcS5VmrhWAHAVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
